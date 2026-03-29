@@ -1,0 +1,18 @@
+//normal dataBase connection in node js(using MongoDB)
+const {MongoClient}=require('mongodb');
+   //const MongoClient=require('mongodb').MongoClient;     up and this is same methodWay
+
+const database='star1';   
+
+const url= 'mongodb://localhost:27017';  
+const client=new MongoClient(url);
+
+ async function getData(){
+  let result=await client.connect();
+    let db = result.db(database);
+  let collection = db.collection('products');
+  let response= await collection.find({ name:'m:40'}).toArray();
+  console.log(response);
+
+}
+getData();
