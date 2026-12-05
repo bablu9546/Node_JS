@@ -1,0 +1,1 @@
+Node.js is an open-source, cross-platform JavaScript runtime environment that executes JavaScript code outside of a web browser. Built on Google Chrome's V8 JavaScript engine, it allows developers to use JavaScript for server-side programming, backend services, and command-line tools rather than restricting the language to frontend web pages
